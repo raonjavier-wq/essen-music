@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b09">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Essen Music">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <link rel="manifest" href="./manifest.json">
+  <title>Essen Music</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-dark: #070b09;
+      --bg-card: #101914;
+      --accent: #39ff88;
+      --accent-dark: #12c968;
+      --text-main: #f3fff7;
+      --text-muted: #8ca397;
+      --line: rgba(91, 255, 155, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: max(22px, env(safe-area-inset-top)) 16px max(22px, env(safe-area-inset-bottom));
+      background:
+        radial-gradient(ellipse at 70% -10%, rgba(18, 201, 104, 0.16), transparent 48%),
+        var(--bg-dark);
+      color: var(--text-main);
+    }
+
+    main {
+      width: min(100%, 760px);
+      margin: 0 auto;
+      padding: clamp(22px, 6vw, 54px);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(16, 25, 20, 0.96), rgba(9, 14, 11, 0.98));
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38), 0 0 34px rgba(57, 255, 136, 0.06);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .brand img {
+      width: 54px;
+      height: 54px;
+      border: 1px solid rgba(57, 255, 136, 0.4);
+      border-radius: 50%;
+      box-shadow: 0 0 24px rgba(57, 255, 136, 0.22);
+      object-fit: cover;
+    }
+
+    h1 {
+      max-width: 600px;
+      font-size: clamp(30px, 7vw, 52px);
+      line-height: 1.04;
+      letter-spacing: -1.5px;
+    }
+
+    h1 span {
+      color: var(--accent);
+      text-shadow: 0 0 24px rgba(57, 255, 136, 0.22);
+    }
+
+    .intro {
+      max-width: 570px;
+      margin-top: 16px;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .action {
+      display: flex;
+      min-height: 58px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 17px;
+      border: 1px solid rgba(57, 255, 136, 0.4);
+      border-radius: 13px;
+      background: linear-gradient(135deg, #22e879, #0eaa55);
+      color: #041108;
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(18, 201, 104, 0.13);
+      transition: 0.18s ease;
+    }
+
+    .action:hover,
+    .action:focus-visible {
+      outline: none;
+      background: linear-gradient(135deg, #8affb7, #39ff88);
+      box-shadow: 0 0 26px rgba(57, 255, 136, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .action.secondary {
+      border-color: var(--line);
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--text-main);
+      box-shadow: none;
+    }
+
+    .action.secondary:hover,
+    .action.secondary:focus-visible {
+      border-color: rgba(57, 255, 136, 0.45);
+      background: rgba(57, 255, 136, 0.1);
+      color: var(--accent);
+    }
+
+    .install-note {
+      margin-top: 24px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: rgba(57, 255, 136, 0.045);
+      color: #a8c0ae;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .install-note strong {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 28px;
+      color: #718779;
+      font-size: 10px;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <img src="./logo.png" alt="Logotipo de Essen Music">
+      <span>ESSEN MUSIC</span>
+    </div>
+    <h1>Tu música.<br><span>Tu Essen Music.</span></h1>
+    <p class="intro">
+      Reproductor con tema negro y verde neón, playlists personales y una versión web
+      instalable para iPhone.
+    </p>
+    <div class="actions">
+      <a class="action" href="./app.html">▶ Abrir Essen Music para iPhone</a>
+      <a
+        class="action secondary"
+        href="https://github.com/raonjavier-wq/essen-music/releases/download/v3.1/EssenMusic.exe"
+      >⬇ Descargar Essen Music para Windows</a>
+    </div>
+    <div class="install-note">
+      <strong>Instalar en iPhone:</strong> abre la app en Safari o Chrome, toca <strong>Compartir</strong>
+      y selecciona <strong>Añadir a pantalla de inicio</strong>. Después se abrirá como una app independiente.
+      La instalación requiere publicar este sitio con HTTPS, por ejemplo, en GitHub Pages.
+    </div>
+    <footer>EssenMusic 2026 v3.1 · The Essencialsss</footer>
+  </main>
+</body>
+</html>
